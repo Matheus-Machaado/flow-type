@@ -55,22 +55,20 @@ const lastReview = "29 de maio de 2026";
       <section>
         <h2 class="text-xl font-semibold text-fg mb-3">Onde os dados ficam</h2>
         <p>
-          Tudo em <code class="font-mono text-accent">%APPDATA%/flowtype/</code> na sua
-          máquina. Resumo:
+          Tudo fica guardado só no seu computador, numa pasta do Flow Type. Resumo:
         </p>
         <ul class="space-y-2 list-disc pl-5 mt-3">
           <li>
-            <code class="font-mono">flowtype.db</code>: SQLite com FTS5. Guarda
-            transcrições, vocabulário custom, settings e histórico de uso.
+            Suas transcrições, o vocabulário que você cadastrou, as configurações e o
+            histórico de uso.
           </li>
           <li>
-            <code class="font-mono">recordings/YYYY-MM-DD/&lt;ulid&gt;.opus</code>:
-            áudios opcionalmente arquivados. Você define retenção (ex.: deletar áudios
-            com mais de 30 dias) em Settings.
+            Os áudios, se você escolher guardar. Você decide por quanto tempo (ex.: apagar
+            áudios com mais de 30 dias) nas configurações do app.
           </li>
           <li>
-            <code class="font-mono">secrets.env</code>: suas keys da Groq. Em texto,
-            no seu disco. Ninguém mais lê.
+            Suas chaves da Groq. Elas ficam guardadas só no seu computador e ninguém mais
+            tem acesso.
           </li>
         </ul>
       </section>
@@ -121,8 +119,8 @@ const lastReview = "29 de maio de 2026";
       <section>
         <h2 class="text-xl font-semibold text-fg mb-3">Seus direitos</h2>
         <p>
-          Como tudo fica no seu disco, você tem controle total: deletar a pasta
-          <code class="font-mono">%APPDATA%/flowtype/</code> apaga 100% dos dados gerados
+          Como tudo fica no seu computador, você tem controle total: apagar a pasta de
+          dados do Flow Type apaga 100% dos dados gerados
           pelo Flow Type. Sem pedido, sem espera.
         </p>
       </section>

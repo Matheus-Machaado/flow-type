@@ -189,8 +189,9 @@ export function StepTest({
       setTestResult({ text: r.text, latencyMs: r.latencyMs, provider })
       setPhase('success')
     } catch (e) {
-      const msg = e instanceof Error ? e.message : 'desconhecido'
-      setTestError(msg)
+      // detalhe técnico (caminho de arquivo, código de erro) só no console; na tela, frase simples (regra UX010)
+      console.error('[onboarding] teste de transcrição falhou', e)
+      setTestError('confira sua internet e a chave da Groq, e tente de novo.')
       setPhase('error')
     }
   }
@@ -338,7 +339,7 @@ export function StepTest({
                   erro
                 </div>
                 <div className="text-xs text-text-secondary">
-                  Não foi possível transcrever: {testError ?? 'erro desconhecido'}
+                  Não foi possível transcrever agora: {testError ?? 'tente de novo.'}
                 </div>
                 <Button variant="ghost" size="sm" onClick={recordAgain} className="mt-2 -ml-2">
                   tentar de novo
