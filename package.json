@@ -20,6 +20,7 @@
     "test:e2e": "node scripts/run-e2e.mjs",
     "lighthouse": "node scripts/lighthouse-site.mjs",
     "smoke": "node scripts/smoke-harness.mjs",
+    "qa:rolagem": "node scripts/qa-rolagem.cjs",
     "postinstall": "echo postinstall ok"
   },
   "dependencies": {
